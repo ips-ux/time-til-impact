@@ -1,0 +1,93 @@
+{
+  "standard": 1,
+  "id": "time-til-impact",
+  "name": "Time 'Til Impact",
+  "package": "time_til_impact",
+  "folder": "TimeTilImpact",
+  "env_prefix": "TIME_TIL_IMPACT",
+  "summary": "A countdown to the ground when you are flying at a planet or moon, with brake warnings.",
+  "kind": "overlay",
+  "game_api": {
+    "reads": [
+      "vehicle.flight.instruments",
+      "vehicle.flight.state",
+      "vehicle.state.class_name",
+      "actor.vitals.gravity",
+      "game.state"
+    ],
+    "triggers_actions": false,
+    "sdk_game_build": "5.0.205.33738"
+  },
+  "sends_keys_or_clicks": false,
+  "network": "none (talks only to the game on this PC, 127.0.0.1:2942)",
+  "support": "support@jvckpot.com",
+  "player_data": {
+    "root": "%LOCALAPPDATA%\\TimeTilImpact",
+    "entries": [
+      {
+        "path": "settings.json",
+        "kind": "settings",
+        "holds": "the settings the player changed, including volume and mute set on the panel"
+      },
+      {
+        "path": "sounds",
+        "kind": "content",
+        "holds": "the player's own alarm and voice recordings"
+      },
+      {
+        "path": "state",
+        "kind": "state",
+        "holds": "braking learned per ship; where the game was last found"
+      },
+      {
+        "path": "cache",
+        "kind": "cache",
+        "holds": "the alarm and voice recordings converted for playing, made again when missing"
+      },
+      {
+        "path": "logs",
+        "kind": "logs",
+        "holds": "when the panel appeared and left, for finding faults"
+      }
+    ],
+    "outside_root": [],
+    "retired": [
+      {
+        "path": "cache\\tone-*.wav",
+        "kind": "cache",
+        "since": "0.2.0",
+        "holds": "the warning tones of version 0.1"
+      },
+      {
+        "path": "cache\\*-v2-*.wav",
+        "kind": "cache",
+        "since": "0.3.0",
+        "holds": "the built-in warning sounds of version 0.2"
+      },
+      {
+        "path": "sounds\\caution.wav",
+        "kind": "content",
+        "since": "0.3.0",
+        "holds": "the player's own caution sound for version 0.2 (now alarm-level-1.wav)"
+      },
+      {
+        "path": "sounds\\warning.wav",
+        "kind": "content",
+        "since": "0.3.0",
+        "holds": "the player's own warning sound for version 0.2 (now alarm-level-2.wav)"
+      },
+      {
+        "path": "sounds\\mayday.wav",
+        "kind": "content",
+        "since": "0.3.0",
+        "holds": "the player's own mayday sound for version 0.2 (now abort-female.wav)"
+      },
+      {
+        "path": "state\\ui.json",
+        "kind": "state",
+        "since": "0.5.0",
+        "holds": "the mute choice of version 0.4 (now in settings.json)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "show_when_not_descending": true,
+  "sound": true,
+  "volume": 0.6,
+  "scale": 1.0,
+  "opacity": 0.88,
+  "top_offset_px": 40,
+  "caution_s": 8.0,
+  "warning_s": 3.0,
+  "alert_min_descent_ms": 20.0,
+  "assumed_brake_g": 2.0,
+  "safety_factor": 0.8,
+  "reaction_s": 1.0,
+  "use_ship_stats": true,
+  "learn_braking": true,
+  "max_display_s": 5999.0,
+  "mute_hotkey": "ctrl+alt+m",
+  "glass_blur": true,
+  "muted": false
+}

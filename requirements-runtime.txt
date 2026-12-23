@@ -1,0 +1,4 @@
+# What the player's copy needs, pinned. Same pins as Hal's runtime, so one bundled runtime can
+# serve both (Hal's list is a superset). grpcio-tools is dev-only (regenerating the stubs).
+grpcio==1.86.1
+protobuf==7.37.1

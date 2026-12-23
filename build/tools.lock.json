@@ -1,0 +1,13 @@
+{
+  "_comment": "Pinned build inputs. build/build_portable.py downloads each into build/tools/ and refuses a file whose size or SHA-256 differs. Same Python build as Hal's runtime.",
+  "python": {
+    "version": "3.12.13+20260718",
+    "runtime_id": "py3.12.13-pbs20260718",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20260718/cpython-3.12.13%2B20260718-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+    "file": "cpython-3.12.13+20260718-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+    "size": 21932298,
+    "sha256": "0d422a1439ec308e03f47df551bc30f5994727c456e414b026d202bcda9b7c1c",
+    "sha256_source": "https://github.com/astral-sh/python-build-standalone/releases/download/20260718/SHA256SUMS",
+    "unpack": "tar"
+  }
+}

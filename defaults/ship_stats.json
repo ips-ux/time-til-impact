@@ -1,0 +1,1335 @@
+{
+ "source": "Star Citizen Wiki API (api.star-citizen.wiki), values extracted from the game files",
+ "game_version": "4.10.3-LIVE.13165946",
+ "unit": "g (1 g = 9.80665 m/s2), ship without cargo",
+ "ships": {
+  "aegs_avenger_stalker": {
+   "name": "Aegis Avenger Stalker",
+   "main": 10.51,
+   "retro": 0.09
+  },
+  "aegs_avenger_stalker_display": {
+   "name": "Aegis Avenger Stalker",
+   "main": 10.51,
+   "retro": 0.09
+  },
+  "aegs_avenger_titan": {
+   "name": "Aegis Avenger Titan",
+   "main": 10.51,
+   "retro": 0.09
+  },
+  "aegs_avenger_titan_renegade": {
+   "name": "Aegis Avenger Titan Renegade",
+   "main": 10.51,
+   "retro": 0.09
+  },
+  "aegs_avenger_warlock": {
+   "name": "Aegis Avenger Warlock",
+   "main": 11.25,
+   "retro": 0.09
+  },
+  "aegs_eclipse": {
+   "name": "Aegis Eclipse",
+   "main": 8.03,
+   "retro": 0.45
+  },
+  "aegs_eclipse_bis2950": {
+   "name": "Aegis Eclipse",
+   "main": 8.03,
+   "retro": 0.45
+  },
+  "aegs_gladius": {
+   "name": "Aegis Gladius",
+   "main": 9.76,
+   "retro": 0.4
+  },
+  "aegs_gladius_pir": {
+   "name": "Aegis Gladius Pirate",
+   "main": 9.76,
+   "retro": 0.4
+  },
+  "aegs_gladius_valiant": {
+   "name": "Aegis Gladius Valiant",
+   "retro": 39.04
+  },
+  "aegs_hammerhead_gs": {
+   "name": "Aegis Hammerhead",
+   "main": 5.63,
+   "retro": 2.05
+  },
+  "aegs_idris_m": {
+   "name": "Aegis Idris-M",
+   "main": 2.03,
+   "retro": 1.52
+  },
+  "aegs_idris_p": {
+   "name": "Aegis Idris-P",
+   "main": 2.03,
+   "retro": 1.52
+  },
+  "aegs_idris_p_collector_military": {
+   "name": "Aegis Idris-P Wikelo War Special",
+   "main": 2.03,
+   "retro": 1.52
+  },
+  "aegs_idris_p_fw_25": {
+   "name": "Aegis Idris-P",
+   "main": 2.03,
+   "retro": 1.52
+  },
+  "aegs_idris_p_tsg": {
+   "name": "Aegis Idris-P",
+   "main": 2.03,
+   "retro": 1.52
+  },
+  "aegs_javelin": {
+   "name": "Aegis Javelin",
+   "main": 2.33,
+   "retro": 0.72
+  },
+  "aegs_reclaimer": {
+   "name": "Aegis Reclaimer",
+   "main": 2.09,
+   "retro": 1.57
+  },
+  "aegs_reclaimer_showdown": {
+   "name": "Aegis Reclaimer 2949 Best In Show Edition",
+   "main": 2.09,
+   "retro": 1.57
+  },
+  "aegs_redeemer": {
+   "name": "Aegis Redeemer",
+   "main": 7.51,
+   "retro": 3.87,
+   "vtol": 2.2
+  },
+  "aegs_retaliator": {
+   "name": "Aegis Retaliator",
+   "main": 3.99,
+   "retro": 2.87,
+   "vtol": 1.76
+  },
+  "aegs_sabre": {
+   "name": "Aegis Sabre",
+   "main": 10.8,
+   "retro": 2.21
+  },
+  "aegs_sabre_comet": {
+   "name": "Aegis Sabre Comet",
+   "main": 10.8,
+   "retro": 2.21
+  },
+  "aegs_sabre_firebird": {
+   "name": "Aegis Sabre Firebird",
+   "main": 12.85,
+   "retro": 0.39
+  },
+  "aegs_sabre_firebird_collector_milt": {
+   "name": "Aegis Sabre Firebird Wikelo War Special",
+   "main": 12.85,
+   "retro": 0.39
+  },
+  "aegs_sabre_peregrine": {
+   "name": "Aegis Sabre Peregrine",
+   "main": 14.7,
+   "retro": 0.49
+  },
+  "aegs_sabre_peregrine_collector_competition": {
+   "name": "Aegis Sabre Peregrine Wikelo Speedy Special",
+   "main": 14.7,
+   "retro": 0.49
+  },
+  "aegs_sabre_raven": {
+   "name": "Aegis Sabre Raven",
+   "main": 13.58,
+   "retro": 0.96
+  },
+  "aegs_sabre_raven_ex": {
+   "name": "Aegis Sabre Raven EX",
+   "main": 15.22,
+   "retro": 4.48
+  },
+  "aegs_tiburon": {
+   "name": "Aegis Tiburon",
+   "main": 5.28,
+   "retro": 2.11
+  },
+  "aegs_vanguard": {
+   "name": "Aegis Vanguard Warden",
+   "main": 9.87,
+   "retro": 3.54
+  },
+  "aegs_vanguard_harbinger": {
+   "name": "Aegis Vanguard Harbinger",
+   "main": 9.95,
+   "retro": 3.56
+  },
+  "aegs_vanguard_hoplite": {
+   "name": "Aegis Vanguard Hoplite",
+   "main": 10.11,
+   "retro": 2.79
+  },
+  "aegs_vanguard_sentinel": {
+   "name": "Aegis Vanguard Sentinel",
+   "main": 13.03,
+   "retro": 4.68
+  },
+  "anvl_arrow": {
+   "name": "Anvil Arrow",
+   "main": 15.24,
+   "retro": 5.08
+  },
+  "anvl_asgard": {
+   "name": "Anvil Asgard",
+   "main": 4.91,
+   "retro": 2.74
+  },
+  "anvl_asgard_collector_military": {
+   "name": "Anvil Asgard Wikelo War Special",
+   "main": 4.91,
+   "retro": 2.74
+  },
+  "anvl_c8_pisces": {
+   "name": "Anvil C8 Pisces",
+   "main": 8.56,
+   "retro": 2.7
+  },
+  "anvl_c8r_pisces": {
+   "name": "Anvil C8R Pisces Rescue",
+   "main": 8.56,
+   "retro": 2.7
+  },
+  "anvl_c8x_pisces_expedition": {
+   "name": "Anvil C8X Pisces Expedition",
+   "main": 8.56,
+   "retro": 2.7
+  },
+  "anvl_carrack": {
+   "name": "Anvil Carrack",
+   "main": 5.19,
+   "retro": 2.07,
+   "vtol": 1.16
+  },
+  "anvl_carrack_bis2950": {
+   "name": "Anvil Carrack",
+   "main": 5.19,
+   "retro": 2.07,
+   "vtol": 1.16
+  },
+  "anvl_carrack_expedition": {
+   "name": "Anvil Carrack Expedition",
+   "main": 5.19,
+   "retro": 2.07,
+   "vtol": 1.16
+  },
+  "anvl_gladiator": {
+   "name": "Anvil Gladiator",
+   "main": 7.55,
+   "retro": 7.65
+  },
+  "anvl_hawk": {
+   "name": "Anvil Hawk",
+   "main": 13.72,
+   "retro": 4.4
+  },
+  "anvl_hornet_f7_mk2_collector_mod": {
+   "name": "Anvil F7 Hornet Mk Wikelo",
+   "main": 11.94,
+   "retro": 3.88
+  },
+  "anvl_hornet_f7a_mk1": {
+   "name": "Anvil F7A Hornet Mk I",
+   "main": 3.98,
+   "retro": 3.51
+  },
+  "anvl_hornet_f7a_mk2": {
+   "name": "Anvil F7A Hornet Mk II",
+   "main": 13.91,
+   "retro": 5.01
+  },
+  "anvl_hornet_f7a_mk2_exec_military": {
+   "name": "Hornet F7A Mk II PYAM Exec",
+   "main": 13.91,
+   "retro": 5.01
+  },
+  "anvl_hornet_f7a_mk2_exec_stealth": {
+   "name": "Hornet F7A Mk II PYAM Exec",
+   "main": 13.91,
+   "retro": 5.01
+  },
+  "anvl_hornet_f7c": {
+   "name": "Anvil F7C Hornet Mk I",
+   "main": 7.9,
+   "retro": 3.51
+  },
+  "anvl_hornet_f7c_mk2": {
+   "name": "Anvil F7C Hornet Mk II",
+   "main": 14.81,
+   "retro": 5.33
+  },
+  "anvl_hornet_f7c_wildfire": {
+   "name": "Anvil F7C Hornet Wildfire Mk I",
+   "main": 7.9,
+   "retro": 3.51
+  },
+  "anvl_hornet_f7cm": {
+   "name": "Anvil F7C-M Super Hornet Mk I",
+   "main": 10.95,
+   "retro": 2.94
+  },
+  "anvl_hornet_f7cm_heartseeker": {
+   "name": "Anvil F7C-M Hornet Heartseeker Mk I",
+   "main": 10.95,
+   "retro": 2.94
+  },
+  "anvl_hornet_f7cm_mk2": {
+   "name": "Anvil F7C-M Super Hornet Mk II",
+   "main": 11.94,
+   "retro": 3.88
+  },
+  "anvl_hornet_f7cm_mk2_heartseeker": {
+   "name": "Anvil F7C-M Hornet Heartseeker Mk II",
+   "main": 11.94,
+   "retro": 3.88
+  },
+  "anvl_hornet_f7cr": {
+   "name": "Anvil F7C-R Hornet Tracker Mk I",
+   "main": 7.89,
+   "retro": 3.51
+  },
+  "anvl_hornet_f7cr_mk2": {
+   "name": "Anvil F7C-R Hornet Tracker Mk II",
+   "main": 12.45,
+   "retro": 4.51
+  },
+  "anvl_hornet_f7cs": {
+   "name": "Anvil F7C-S Hornet Ghost Mk I",
+   "main": 7.95,
+   "retro": 3.53
+  },
+  "anvl_hornet_f7cs_mk2": {
+   "name": "Anvil F7C-S Hornet Ghost Mk II",
+   "main": 12.45,
+   "retro": 4.51
+  },
+  "anvl_hurricane": {
+   "name": "Anvil Hurricane",
+   "main": 10.81,
+   "retro": 3.93
+  },
+  "anvl_liberator": {
+   "name": "Anvil Liberator",
+   "main": 2.56,
+   "retro": 1.28,
+   "vtol": 1.07
+  },
+  "anvl_lightning_f8": {
+   "name": "Anvil F8A Lightning",
+   "main": 10.55,
+   "retro": 3.7
+  },
+  "anvl_lightning_f8c": {
+   "name": "Anvil F8C Lightning",
+   "main": 10.55,
+   "retro": 3.7
+  },
+  "anvl_lightning_f8c_collector_military": {
+   "name": "Anvil F8C Lightning Wikelo War Special",
+   "main": 10.55,
+   "retro": 3.7
+  },
+  "anvl_lightning_f8c_collector_stealth": {
+   "name": "Anvil F8C Lightning Wikelo Sneak Special",
+   "main": 10.55,
+   "retro": 3.7
+  },
+  "anvl_lightning_f8c_exec": {
+   "name": "Anvil F8C Lightning Executive Edition",
+   "main": 10.55,
+   "retro": 3.7
+  },
+  "anvl_lightning_f8c_exec_military": {
+   "name": "F8C Lightning PYAM Exec",
+   "main": 10.55,
+   "retro": 3.7
+  },
+  "anvl_lightning_f8c_exec_stealth": {
+   "name": "F8C Lightning PYAM Exec",
+   "main": 10.55,
+   "retro": 3.7
+  },
+  "anvl_lightning_f8c_plat": {
+   "name": "Anvil F8C Lightning",
+   "main": 10.55,
+   "retro": 3.7
+  },
+  "anvl_paladin": {
+   "name": "Anvil Paladin",
+   "main": 3.93,
+   "retro": 2.52,
+   "vtol": 1.91
+  },
+  "anvl_terrapin": {
+   "name": "Anvil Terrapin",
+   "main": 2.89,
+   "retro": 2.84
+  },
+  "anvl_terrapin_medic": {
+   "name": "Anvil Terrapin Medic",
+   "main": 2.89,
+   "retro": 2.84
+  },
+  "anvl_terrapin_medic_collector_medic": {
+   "name": "Anvil Terrapin Medic Wikelo Savior Special",
+   "main": 2.89,
+   "retro": 2.84
+  },
+  "anvl_valkyrie": {
+   "name": "Anvil Valkyrie",
+   "main": 5.94,
+   "retro": 2.7
+  },
+  "anvl_valkyrie_bis2950": {
+   "name": "Anvil Valkyrie",
+   "main": 5.94,
+   "retro": 2.7
+  },
+  "argo_mole": {
+   "name": "Argo MOLE",
+   "main": 2.87,
+   "retro": 3.59,
+   "vtol": 2.25
+  },
+  "argo_mole_btala": {
+   "name": "ARGO MOLE Alliance",
+   "main": 2.87,
+   "retro": 3.59,
+   "vtol": 2.25
+  },
+  "argo_moth": {
+   "name": "Argo MOTH",
+   "main": 3.56,
+   "retro": 3.62,
+   "vtol": 1.62
+  },
+  "argo_raft": {
+   "name": "Argo RAFT",
+   "main": 2.61,
+   "retro": 2.25,
+   "vtol": 1.56
+  },
+  "argo_raft_collector_indust": {
+   "name": "Argo RAFT Wikelo Work Special",
+   "main": 2.61,
+   "retro": 2.25,
+   "vtol": 1.56
+  },
+  "argo_srv": {
+   "name": "Argo SRV",
+   "main": 3.38,
+   "retro": 2.08,
+   "vtol": 0.52
+  },
+  "banu_defender": {
+   "name": "Banu Defender",
+   "main": 12.44,
+   "retro": 4.4
+  },
+  "cnou_mustang_alpha": {
+   "name": "C.O. Mustang Alpha",
+   "main": 15.53,
+   "retro": 5.16
+  },
+  "cnou_mustang_alpha_citizencon2018": {
+   "name": "C.O. Mustang CitizenCon 2948 Edition",
+   "main": 15.53,
+   "retro": 5.16
+  },
+  "cnou_mustang_beta": {
+   "name": "C.O. Mustang Beta",
+   "main": 15.28,
+   "retro": 5.28
+  },
+  "cnou_mustang_delta": {
+   "name": "C.O. Mustang Delta",
+   "main": 15.17,
+   "retro": 4.97
+  },
+  "cnou_mustang_gamma": {
+   "name": "C.O. Mustang Gamma",
+   "main": 15.83,
+   "retro": 5.36
+  },
+  "cnou_mustang_omega": {
+   "name": "C.O. Mustang Omega",
+   "main": 15.83,
+   "retro": 5.36
+  },
+  "cnou_nomad": {
+   "name": "C.O. Nomad",
+   "main": 10.84,
+   "retro": 3.77
+  },
+  "crus_intrepid": {
+   "name": "Crusader Intrepid",
+   "main": 6.09,
+   "retro": 4.57,
+   "vtol": 0.76
+  },
+  "crus_intrepid_collector_indust": {
+   "name": "Crusader Intrepid Wikelo Work Special",
+   "main": 6.09,
+   "retro": 4.57,
+   "vtol": 0.76
+  },
+  "crus_spirit_a1": {
+   "name": "Crusader A1 Spirit",
+   "main": 10.61,
+   "retro": 3.9,
+   "vtol": 5.42
+  },
+  "crus_spirit_c1": {
+   "name": "Crusader C1 Spirit",
+   "main": 10.61,
+   "retro": 3.9,
+   "vtol": 5.42
+  },
+  "crus_spirit_c1_civilian": {
+   "name": "Crusader C1 Spirit Wikelo Special",
+   "main": 10.61,
+   "retro": 3.9,
+   "vtol": 5.42
+  },
+  "crus_star_runner": {
+   "name": "Crusader Mercury Star Runner",
+   "main": 6.7,
+   "retro": 3.35,
+   "vtol": 1.48
+  },
+  "crus_starfighter_inferno": {
+   "name": "Crusader Ares Star Fighter Inferno",
+   "main": 8.95,
+   "retro": 3.32
+  },
+  "crus_starfighter_inferno_collector_military": {
+   "name": "Crusader Ares Star Fighter Inferno Wikelo War Special",
+   "main": 8.95,
+   "retro": 3.32
+  },
+  "crus_starfighter_ion": {
+   "name": "Crusader Ares Star Fighter Ion",
+   "main": 8.95,
+   "retro": 3.32
+  },
+  "crus_starfighter_ion_collector_stealth": {
+   "name": "Crusader Ares Star Fighter Ion Wikelo Sneak Special",
+   "main": 8.95,
+   "retro": 3.32
+  },
+  "crus_starlifter_a2": {
+   "name": "Crusader A2 Hercules Starlifter",
+   "main": 6.94,
+   "retro": 0.58,
+   "vtol": 2.52
+  },
+  "crus_starlifter_a2_collector_military": {
+   "name": "Crusader A2 Hercules Starlifter Wikelo War Special",
+   "main": 6.94,
+   "retro": 0.58,
+   "vtol": 2.52
+  },
+  "crus_starlifter_c2": {
+   "name": "Crusader C2 Hercules Starlifter",
+   "main": 6.94,
+   "retro": 0.58,
+   "vtol": 2.52
+  },
+  "crus_starlifter_m2": {
+   "name": "Crusader M2 Hercules Starlifter",
+   "main": 6.94,
+   "retro": 0.58,
+   "vtol": 2.52
+  },
+  "drak_buccaneer": {
+   "name": "Drake Buccaneer",
+   "main": 17.52,
+   "retro": 4.09
+  },
+  "drak_caterpillar": {
+   "name": "Drake Caterpillar",
+   "main": 4.22,
+   "retro": 1.7
+  },
+  "drak_caterpillar_boarded_shatteredblade": {
+   "name": "Drake Caterpillar",
+   "main": 4.22,
+   "retro": 1.7
+  },
+  "drak_caterpillar_pirate": {
+   "name": "Drake Caterpillar Pirate",
+   "main": 4.22,
+   "retro": 1.7
+  },
+  "drak_clipper": {
+   "name": "Drake Clipper",
+   "main": 9.89,
+   "retro": 3.84
+  },
+  "drak_clipper_collector_military": {
+   "name": "Drake Clipper Wikelo War Special",
+   "main": 9.89,
+   "retro": 3.84
+  },
+  "drak_command_module": {
+   "name": "Drake Command Module",
+   "main": 5.36,
+   "retro": 4.02
+  },
+  "drak_corsair": {
+   "name": "Drake Corsair",
+   "main": 6.21,
+   "retro": 2.48
+  },
+  "drak_corsair_exec_military": {
+   "name": "Corsair PYAM Exec",
+   "main": 6.21,
+   "retro": 2.48
+  },
+  "drak_corsair_exec_stealthindustrial": {
+   "name": "Corsair PYAM Exec",
+   "main": 6.21,
+   "retro": 2.48
+  },
+  "drak_cutlass_black": {
+   "name": "Drake Cutlass Black",
+   "main": 7.93,
+   "retro": 1.23
+  },
+  "drak_cutlass_black_bis2950": {
+   "name": "Drake Cutlass Black",
+   "main": 7.93,
+   "retro": 1.23
+  },
+  "drak_cutlass_black_exec_military": {
+   "name": "Cutlass Black PYAM Exec",
+   "main": 7.93,
+   "retro": 1.23
+  },
+  "drak_cutlass_black_exec_stealth": {
+   "name": "Cutlass Black PYAM Exec",
+   "main": 7.93,
+   "retro": 1.23
+  },
+  "drak_cutlass_blue": {
+   "name": "Drake Cutlass Blue",
+   "main": 7.8,
+   "retro": 1.02
+  },
+  "drak_cutlass_blue_bis2950": {
+   "name": "Drake Cutlass Blue",
+   "main": 7.8,
+   "retro": 1.02
+  },
+  "drak_cutlass_red": {
+   "name": "Drake Cutlass Red",
+   "main": 7.64,
+   "retro": 0.97
+  },
+  "drak_cutlass_red_bis2950": {
+   "name": "Drake Cutlass Red",
+   "main": 7.64,
+   "retro": 0.97
+  },
+  "drak_cutlass_steel": {
+   "name": "Drake Cutlass Steel",
+   "main": 7.85,
+   "retro": 0.89
+  },
+  "drak_cutter": {
+   "name": "Drake Cutter",
+   "main": 1.31,
+   "retro": 3.5,
+   "vtol": 7.99
+  },
+  "drak_cutter_rambler": {
+   "name": "Drake Cutter Rambler",
+   "main": 1.31,
+   "retro": 3.5,
+   "vtol": 7.99
+  },
+  "drak_cutter_scout": {
+   "name": "Drake Cutter Scout",
+   "main": 1.22,
+   "retro": 3.26,
+   "vtol": 7.56
+  },
+  "drak_golem": {
+   "name": "Drake Golem",
+   "main": 9.87,
+   "retro": 4.4,
+   "vtol": 1.68
+  },
+  "drak_golem_btala": {
+   "name": "Drake Golem Alliance",
+   "main": 9.87,
+   "retro": 4.4,
+   "vtol": 1.68
+  },
+  "drak_golem_collector_indust": {
+   "name": "Drake Golem Wikelo Work Special",
+   "main": 9.87,
+   "retro": 4.4,
+   "vtol": 1.68
+  },
+  "drak_golem_ox": {
+   "name": "Drake Golem OX",
+   "main": 8.97,
+   "retro": 4.0,
+   "vtol": 1.53
+  },
+  "drak_ironclad": {
+   "name": "Drake Ironclad",
+   "main": 3.65,
+   "retro": 2.08,
+   "vtol": 6.07
+  },
+  "drak_ironclad_assault": {
+   "name": "Drake Ironclad Assault",
+   "main": 3.94,
+   "retro": 2.42,
+   "vtol": 6.07
+  },
+  "drak_marauder": {
+   "name": "Drake Marauder",
+   "main": 14.54,
+   "retro": 4.73
+  },
+  "drak_pitbull": {
+   "name": "Drake Pitbull",
+   "main": 20.05,
+   "retro": 5.86
+  },
+  "drak_vulture": {
+   "name": "Drake Vulture",
+   "main": 5.84,
+   "retro": 3.18,
+   "vtol": 0.1
+  },
+  "espr_prowler": {
+   "name": "Esperia Prowler",
+   "main": 2.6,
+   "retro": 4.01
+  },
+  "espr_talon": {
+   "name": "Esperia Talon",
+   "main": 16.49,
+   "retro": 5.37,
+   "vtol": 4.37
+  },
+  "espr_talon_shrike": {
+   "name": "Esperia Talon Shrike",
+   "main": 16.49,
+   "retro": 5.37,
+   "vtol": 4.37
+  },
+  "gama_hyun": {
+   "name": "Gatac Hyun",
+   "main": 4.82,
+   "retro": 3.04
+  },
+  "gama_railen": {
+   "name": "Gatac Railen",
+   "main": 3.94,
+   "retro": 2.37,
+   "vtol": 0.71
+  },
+  "gama_syulen": {
+   "name": "Gatac Syulen",
+   "main": 11.07,
+   "retro": 4.92
+  },
+  "gama_syulen_exec_military": {
+   "name": "Syulen PYAM Exec",
+   "main": 11.07,
+   "retro": 4.92
+  },
+  "gama_syulen_exec_stealth": {
+   "name": "Syulen PYAM Exec",
+   "main": 11.07,
+   "retro": 4.92
+  },
+  "gama_tyilui": {
+   "name": "Gatac Tyilui",
+   "main": 3.88,
+   "retro": 2.38,
+   "vtol": 0.68
+  },
+  "glsn_basher": {
+   "name": "Grey's Basher",
+   "main": 19.85,
+   "retro": 6.4
+  },
+  "glsn_shiv": {
+   "name": "Grey's Shiv",
+   "main": 11.17,
+   "retro": 3.99
+  },
+  "krig_l21_wolf": {
+   "name": "Kruger L-21 Wolf",
+   "main": 23.25,
+   "retro": 7.35
+  },
+  "krig_l21_wolf_collector_military": {
+   "name": "Kruger L-21 Wolf Wikelo War Special",
+   "main": 23.25,
+   "retro": 7.35
+  },
+  "krig_l21_wolf_collector_stealth": {
+   "name": "Kruger L-21 Wolf Wikelo Sneak Special",
+   "main": 23.25,
+   "retro": 7.35
+  },
+  "krig_l22_alphawolf": {
+   "name": "Kruger L-22 Alpha Wolf",
+   "main": 21.8,
+   "retro": 7.37
+  },
+  "krig_l22_alphawolf_collector_military": {
+   "name": "Kruger L-22 Alpha Wolf Wikelo War Special",
+   "main": 21.8,
+   "retro": 7.37
+  },
+  "krig_p52_merlin": {
+   "name": "Kruger P-52 Merlin",
+   "main": 23.21,
+   "retro": 4.94
+  },
+  "krig_p72_archimedes": {
+   "name": "Kruger P-72 Archimedes",
+   "main": 19.4,
+   "retro": 4.35
+  },
+  "krig_p72_archimedes_emerald": {
+   "name": "Kruger P-72 Archimedes Emerald",
+   "main": 19.4,
+   "retro": 4.35
+  },
+  "krig_s65_stingray": {
+   "name": "Kruger S-65 Stingray",
+   "main": 12.86,
+   "retro": 4.62
+  },
+  "krig_s65_stingray_ballistic": {
+   "name": "Kruger S-65 Stingray",
+   "main": 12.86,
+   "retro": 4.62
+  },
+  "misc_fortune": {
+   "name": "MISC Fortune",
+   "main": 5.57,
+   "retro": 4.15
+  },
+  "misc_fortune_collector_industrial": {
+   "name": "MISC Fortune Wikelo Special",
+   "main": 5.57,
+   "retro": 4.15
+  },
+  "misc_freelancer": {
+   "name": "MISC Freelancer",
+   "main": 6.64,
+   "retro": 2.79
+  },
+  "misc_freelancer_dur": {
+   "name": "MISC Freelancer DUR",
+   "main": 7.1,
+   "retro": 2.75
+  },
+  "misc_freelancer_max": {
+   "name": "MISC Freelancer MAX",
+   "main": 8.53,
+   "retro": 2.75
+  },
+  "misc_freelancer_mis": {
+   "name": "MISC Freelancer MIS",
+   "main": 6.52,
+   "retro": 3.64
+  },
+  "misc_hull_a": {
+   "name": "MISC Hull A",
+   "main": 8.72,
+   "retro": 4.65,
+   "vtol": 3.33
+  },
+  "misc_hull_b": {
+   "name": "MISC Hull B",
+   "main": 6.15,
+   "retro": 3.77,
+   "vtol": 1.35
+  },
+  "misc_hull_c": {
+   "name": "MISC Hull C",
+   "main": 3.87,
+   "retro": 2.82,
+   "vtol": 0.39
+  },
+  "misc_prospector": {
+   "name": "MISC Prospector",
+   "main": 5.76,
+   "retro": 4.43
+  },
+  "misc_prospector_btala": {
+   "name": "MISC Prospector Alliance",
+   "main": 5.76,
+   "retro": 4.43
+  },
+  "misc_prospector_collector_indust": {
+   "name": "MISC Prospector Wikelo Work Special",
+   "main": 5.76,
+   "retro": 4.43
+  },
+  "misc_razor": {
+   "name": "Mirai Razor",
+   "main": 19.14,
+   "retro": 4.19
+  },
+  "misc_razor_ex": {
+   "name": "Mirai Razor EX",
+   "main": 19.15,
+   "retro": 4.19
+  },
+  "misc_razor_lx": {
+   "name": "Mirai Razor LX",
+   "main": 17.77,
+   "retro": 3.89
+  },
+  "misc_reliant": {
+   "name": "MISC Reliant Kore",
+   "main": 5.8,
+   "retro": 6.17
+  },
+  "misc_reliant_mako": {
+   "name": "MISC Reliant Mako",
+   "main": 5.8,
+   "retro": 6.17
+  },
+  "misc_reliant_sen": {
+   "name": "MISC Reliant Sen",
+   "main": 5.8,
+   "retro": 6.17
+  },
+  "misc_reliant_tana": {
+   "name": "MISC Reliant Tana",
+   "main": 5.83,
+   "retro": 6.21
+  },
+  "misc_starfarer": {
+   "name": "MISC Starfarer",
+   "main": 2.69,
+   "retro": 1.47,
+   "vtol": 1.88
+  },
+  "misc_starfarer_gemini": {
+   "name": "MISC Starfarer Gemini",
+   "main": 2.66,
+   "retro": 1.46,
+   "vtol": 1.87
+  },
+  "misc_starlancer_max": {
+   "name": "MISC Starlancer MAX",
+   "main": 5.43,
+   "retro": 3.07,
+   "vtol": 1.84
+  },
+  "misc_starlancer_max_collector_indust": {
+   "name": "MISC Starlancer MAX Wikelo Work Special",
+   "main": 5.43,
+   "retro": 3.07,
+   "vtol": 1.84
+  },
+  "misc_starlancer_tac": {
+   "name": "MISC Starlancer TAC",
+   "main": 3.66,
+   "retro": 2.07,
+   "vtol": 0.83
+  },
+  "misc_starlancer_tac_collector_military": {
+   "name": "MISC Starlancer TAC Wikelo War Special",
+   "main": 3.66,
+   "retro": 2.07,
+   "vtol": 0.83
+  },
+  "misc_starlite": {
+   "name": "MISC Starlite",
+   "main": 4.3,
+   "retro": 3.22,
+   "vtol": 1.61
+  },
+  "mrai_guardian": {
+   "name": "Mirai Guardian",
+   "main": 5.31,
+   "retro": 4.65
+  },
+  "mrai_guardian_military": {
+   "name": "Mirai Guardian Wikelo War Special",
+   "main": 5.31,
+   "retro": 4.65
+  },
+  "mrai_guardian_mx": {
+   "name": "Mirai Guardian MX",
+   "main": 8.25,
+   "retro": 3.95
+  },
+  "mrai_guardian_mx_collector_military": {
+   "name": "Mirai Guardian MX Wikelo War Special",
+   "main": 8.25,
+   "retro": 3.95
+  },
+  "mrai_guardian_qi": {
+   "name": "Mirai Guardian QI",
+   "main": 5.31,
+   "retro": 4.65
+  },
+  "mrai_guardian_qi_collector_indust": {
+   "name": "Mirai Guardian QI Wikelo Special",
+   "main": 5.31,
+   "retro": 4.65
+  },
+  "orig_100i": {
+   "name": "Origin 100i",
+   "main": 14.47,
+   "retro": 4.39
+  },
+  "orig_125a": {
+   "name": "Origin 125a",
+   "main": 15.21,
+   "retro": 4.68
+  },
+  "orig_135c": {
+   "name": "Origin 135c",
+   "main": 14.01,
+   "retro": 4.9
+  },
+  "orig_300i": {
+   "name": "Origin 300i",
+   "main": 18.44,
+   "retro": 4.41
+  },
+  "orig_315p": {
+   "name": "Origin 315p",
+   "main": 18.2,
+   "retro": 4.35
+  },
+  "orig_325a": {
+   "name": "Origin 325a",
+   "main": 18.53,
+   "retro": 4.43
+  },
+  "orig_350r": {
+   "name": "Origin 350r",
+   "main": 18.92,
+   "retro": 3.93
+  },
+  "orig_400i": {
+   "name": "Origin 400i",
+   "main": 6.28,
+   "retro": 3.08,
+   "vtol": 2.88
+  },
+  "orig_600i": {
+   "name": "Origin 600i",
+   "main": 4.37,
+   "retro": 2.19
+  },
+  "orig_600i_bis2951": {
+   "name": "Origin 600i 2951 BIS",
+   "main": 4.37,
+   "retro": 2.19
+  },
+  "orig_600i_executive_edition": {
+   "name": "Origin 600i Executive Edition",
+   "main": 4.37,
+   "retro": 2.19
+  },
+  "orig_600i_touring": {
+   "name": "Origin 600i Touring",
+   "main": 4.37,
+   "retro": 2.19
+  },
+  "orig_85x": {
+   "name": "Origin 85X Limited",
+   "main": 18.65,
+   "retro": 5.66
+  },
+  "orig_890jump": {
+   "name": "Origin 890 Jump",
+   "main": 2.54,
+   "retro": 1.52,
+   "vtol": 0.87
+  },
+  "orig_m50": {
+   "name": "Origin M50 Interceptor",
+   "main": 20.28,
+   "retro": 4.49
+  },
+  "orig_m80": {
+   "name": "Origin M80",
+   "main": 15.76,
+   "retro": 3.88
+  },
+  "rsi_apollo_medivac": {
+   "name": "RSI Apollo Medivac",
+   "main": 4.46,
+   "retro": 2.62,
+   "vtol": 1.04
+  },
+  "rsi_apollo_triage": {
+   "name": "RSI Apollo Triage",
+   "main": 4.19,
+   "retro": 2.62,
+   "vtol": 0.96
+  },
+  "rsi_apollo_triage_collector_stealth": {
+   "name": "RSI Apollo Triage Wikelo Sneak Special",
+   "main": 4.19,
+   "retro": 2.62,
+   "vtol": 0.96
+  },
+  "rsi_aurora_gs_cl": {
+   "name": "RSI Aurora Mk I CL",
+   "main": 11.95,
+   "retro": 4.53
+  },
+  "rsi_aurora_gs_es": {
+   "name": "RSI Aurora Mk I ES",
+   "main": 12.73,
+   "retro": 4.48
+  },
+  "rsi_aurora_gs_ln": {
+   "name": "RSI Aurora Mk I LN",
+   "main": 13.7,
+   "retro": 4.58
+  },
+  "rsi_aurora_gs_lx": {
+   "name": "RSI Aurora Mk I  LX",
+   "main": 13.04,
+   "retro": 4.48
+  },
+  "rsi_aurora_gs_mr": {
+   "name": "RSI Aurora Mk I MR",
+   "main": 14.23,
+   "retro": 4.56
+  },
+  "rsi_aurora_gs_se": {
+   "name": "RSI Aurora Mk I SE",
+   "main": 13.7,
+   "retro": 4.58
+  },
+  "rsi_aurora_mk2": {
+   "name": "RSI Aurora Mk II",
+   "main": 12.73,
+   "retro": 4.23,
+   "vtol": 0.58
+  },
+  "rsi_constellation_andromeda_gs": {
+   "name": "RSI Constellation Mk IV Andromeda",
+   "main": 5.98,
+   "retro": 3.0,
+   "vtol": 0.67
+  },
+  "rsi_constellation_andromeda_gs_display": {
+   "name": "RSI Constellation Mk IV Andromeda",
+   "main": 5.98,
+   "retro": 3.0,
+   "vtol": 0.67
+  },
+  "rsi_constellation_aquila_gs": {
+   "name": "RSI Constellation Mk IV Aquila",
+   "main": 6.5,
+   "retro": 3.28,
+   "vtol": 0.63
+  },
+  "rsi_constellation_mk5_centaurus": {
+   "name": "RSI Constellation Mk V Centaurus",
+   "main": 6.5,
+   "retro": 2.61,
+   "vtol": 0.66
+  },
+  "rsi_constellation_mk5_centaurus_display": {
+   "name": "RSI Constellation Mk V Centaurus",
+   "main": 6.5,
+   "retro": 2.61,
+   "vtol": 0.66
+  },
+  "rsi_constellation_phoenix": {
+   "name": "RSI Constellation Mk IV Phoenix",
+   "main": 5.92,
+   "retro": 2.97,
+   "vtol": 1.3
+  },
+  "rsi_constellation_phoenix_gs": {
+   "name": "RSI Constellation Mk IV Phoenix",
+   "main": 6.01,
+   "retro": 3.01,
+   "vtol": 0.67
+  },
+  "rsi_constellation_taurus": {
+   "name": "RSI Constellation Mk IV Taurus",
+   "main": 5.69,
+   "retro": 2.81,
+   "vtol": 1.96
+  },
+  "rsi_constellation_taurus_gs": {
+   "name": "RSI Constellation Mk IV Taurus",
+   "main": 5.77,
+   "retro": 2.89,
+   "vtol": 0.68
+  },
+  "rsi_constellation_taurus_gs_military": {
+   "name": "RSI Constellation Mk IV Taurus Wikelo War Special",
+   "main": 5.77,
+   "retro": 2.89,
+   "vtol": 0.68
+  },
+  "rsi_galaxy": {
+   "name": "RSI Galaxy",
+   "main": 4.1,
+   "retro": 1.8,
+   "vtol": 0.67
+  },
+  "rsi_galaxy_temp_cargo": {
+   "name": "RSI Galaxy",
+   "main": 4.1,
+   "retro": 1.8,
+   "vtol": 0.67
+  },
+  "rsi_galaxy_temp_medical": {
+   "name": "RSI Galaxy",
+   "main": 4.1,
+   "retro": 1.8,
+   "vtol": 0.67
+  },
+  "rsi_hermes": {
+   "name": "RSI Hermes",
+   "main": 4.11,
+   "retro": 2.62,
+   "vtol": 1.05
+  },
+  "rsi_mantis": {
+   "name": "RSI Mantis",
+   "main": 15.32,
+   "retro": 3.6
+  },
+  "rsi_meteor": {
+   "name": "RSI Meteor",
+   "main": 15.98,
+   "retro": 3.15
+  },
+  "rsi_meteor_collector_military": {
+   "name": "RSI Meteor PYAM Exec",
+   "main": 15.98,
+   "retro": 3.15
+  },
+  "rsi_meteor_collector_stealth": {
+   "name": "RSI Meteor Wikelo Sneak Special",
+   "main": 15.98,
+   "retro": 3.15
+  },
+  "rsi_perseus": {
+   "name": "RSI Perseus",
+   "main": 5.71,
+   "retro": 1.97,
+   "vtol": 0.54
+  },
+  "rsi_polaris": {
+   "name": "RSI Polaris",
+   "main": 2.97,
+   "retro": 1.62,
+   "vtol": 0.53
+  },
+  "rsi_polaris_collector_military": {
+   "name": "RSI Polaris",
+   "main": 2.97,
+   "retro": 1.62,
+   "vtol": 0.53
+  },
+  "rsi_salvation": {
+   "name": "RSI Salvation",
+   "main": 8.74,
+   "retro": 4.42
+  },
+  "rsi_scorpius": {
+   "name": "RSI Scorpius",
+   "main": 16.95,
+   "retro": 4.46
+  },
+  "rsi_scorpius_antares": {
+   "name": "RSI Scorpius Antares",
+   "main": 16.95,
+   "retro": 4.46
+  },
+  "rsi_scorpius_stealth": {
+   "name": "RSI Scorpius Wikelo Sneak Special",
+   "main": 16.95,
+   "retro": 4.46
+  },
+  "rsi_skylark": {
+   "name": "RSI Skylark",
+   "main": 17.02,
+   "retro": 5.46
+  },
+  "rsi_skylark_display": {
+   "name": "RSI Skylark",
+   "main": 17.02,
+   "retro": 5.46
+  },
+  "rsi_zeus_cl": {
+   "name": "RSI Zeus Mk II CL",
+   "main": 8.62,
+   "retro": 2.87,
+   "vtol": 2.16
+  },
+  "rsi_zeus_cl_collector_indust": {
+   "name": "RSI Zeus Mk II CL",
+   "main": 8.62,
+   "retro": 2.87,
+   "vtol": 2.16
+  },
+  "rsi_zeus_es": {
+   "name": "RSI Zeus Mk II ES",
+   "main": 9.23,
+   "retro": 2.87,
+   "vtol": 2.21
+  },
+  "rsi_zeus_es_collector_indust": {
+   "name": "RSI Zeus Mk II ES Wikelo Work Special",
+   "main": 9.23,
+   "retro": 2.87,
+   "vtol": 2.21
+  },
+  "vncl_blade": {
+   "name": "Esperia Blade",
+   "main": 17.11,
+   "retro": 5.89
+  },
+  "vncl_glaive": {
+   "name": "Esperia Glaive",
+   "main": 7.36,
+   "retro": 4.78
+  },
+  "vncl_mauler": {
+   "name": "Vanduul Mauler Destroyer",
+   "main": 3.06,
+   "retro": 2.09
+  },
+  "vncl_scythe": {
+   "name": "Vanduul Scythe",
+   "main": 6.33,
+   "retro": 4.69
+  },
+  "vncl_stinger": {
+   "name": "Esperia Stinger",
+   "main": 7.54,
+   "retro": 2.54
+  }
+ }
+}
